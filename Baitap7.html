@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+       
+        
+        .register-container {
+            width: 480px;
+            padding: 50px;
+            border: 2px solid black;
+            margin-top:40px ;
+            margin-left: 40px;
+        }
+        h1 {
+            color:#0f766e ;
+            text-align: center;
+        }
+
+        
+
+        label {
+            display: block;
+            margin-top: 5px;
+            margin-bottom: 2px;
+            color: #0f766e;
+            font-weight:500;
+        }
+
+        input {
+            width: 100%;
+            padding: 4px;
+        }
+        button {
+            width: 100%;
+            margin-top: 12px;
+            padding: 10px 0;
+            background-color: #0f766e;
+            color: white;
+            border-radius: 5px;
+
+        }
+        input {
+            border-radius: 5px;
+            padding: 5px;
+        }
+        select {
+            padding:5px;
+            border-radius: 5px;
+        }
+        textarea {
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <section class="register-container">
+        <h1>Biểu Mẫu Feedback Phòng Khám Nha Khoa
+        </h1>
+        <form>
+            <div>
+            <label for="username">Họ và tên</label>
+            <input type="text" name="username" id="username" value="Nhập họ và tên">
+            </div>
+            <div>
+                <label for="email">Email</label>
+            <input type="email" name="email" id="email" value="example@gmail.com">
+            </div>
+            <div>
+                <label for="serviced">Dịch vụ đã sử dụng</label>
+            <select name="serviced" id="serviced" style="width: 100%;">
+                <option value="krtq">khám răng tổng quát</option>
+                <option value="sm">Súc miệng</option>
+                <option value="cvr">Cạo vôi răng</option>
+            </select>
+            </div>
+            <div>
+                <label for="feel">Mức độ hài lòng</label>
+                <select name="feel" id="feel" style="width: 100%;">
+                <option value="rhl">Rất hài lòng</option>
+                <option value="td">Tạm được</option>
+                <option value="cx">Không được</option>
+            </select>
+            </div>
+            <div>
+                <label for="context">Nội dung phản hồi</label>
+                <textarea name="context" id="context" placeholder="Hãy cho chúng tôi biết cảm nhận của bạn..." cols="50" rows="4">
+
+            </textarea>
+            </div>
+            <div>
+                <button>
+                Gửi feedback
+            </button>
+            </div>
+            
+        </form>
+
+    </section>
+</body>
+</html>
